@@ -47,4 +47,6 @@ Puedes utilizarlo como referencia para explorar sus recursos, estudiar la organi
 
 👨‍🏫 Autor
 
+Sebastian Ferreira Martinez
+
 Proyecto desarrollado como material de apoyo para la materia Unity Aplicada en Videojuegos, de la carrera de Ingeniería en Videojuegos.
