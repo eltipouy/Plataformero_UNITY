@@ -35,9 +35,9 @@ Importa el archivo exportado y revisa los elementos disponibles.
 Proyecto completo
 
 Si necesitas la carpeta completa del proyecto de Unity, puedes descargarla desde itch.io.
-https://sebasferreira.itch.io/plataforma-unity2d
 
-Descargar el proyecto completo en itch.io
+
+Descargar el proyecto completo en itch.io https://sebasferreira.itch.io/plataforma-unity2d
 
 🎓 Uso educativo
 
